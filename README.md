@@ -43,23 +43,23 @@
 
 #### 🎬 Netflix Clone  
 > MERN + JWT Auth + Stripe + Responsive UI  
-[🔗 View Project](https://github.com/yourusername/netflix-clone)
+[🔗 View Project](https://github.com/zeeshan-Dev-Engr/netflix-clone)
 
 #### 💼 Remote Job Search App  
 > Next.js + Zustand + Remotive API + Advanced Filtering  
-[🔗 View Project](https://github.com/yourusername/job-search-app)
+[🔗 View Project](https://github.com/zeeshan-Dev-Engr/Z.jobs1)
 
 #### 🌍 Travel Guide App  
 > REST APIs + Map Integration + Country & City Info  
-[🔗 View Project](https://github.com/yourusername/travel-guide)
+[🔗 View Project](https://github.com/zeeshan-Dev-Engr/travel-guide-app)
 
-#### 🎥 Movie Explorer  
+#### 🎥 AI recipe Finder  
 > Next.js + Zustand + TMDb API + Watchlist Feature  
-[🔗 View Project](https://github.com/yourusername/movie-explorer)
+[🔗 View Project](https://github.com/zeeshan-Dev-Engr/Ai-recipe-finder)
 
 #### 📰 AI News Search API  
 > Next.js API Routes + pgvector + LLM Semantic Search  
-[🔗 View Project](https://github.com/yourusername/ai-news-api)
+[🔗 View Project](https://github.com/zeeshan-Dev-Engr/devnews-app)
 
 ---
 
