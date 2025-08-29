@@ -1,16 +1,23 @@
 <!-- Profile README for Zeeshan Anwar -->
 
-<h1 align="center">Hi 👋, I'm Zeeshan Anwar</h1>
-<h3 align="center">💻 Full-Stack Web Developer | MERN + FastAPI | AI Application Enthusiast</h3>
+<h1 align="center">👋 Hi, I'm Zeeshan Anwar</h1>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F59E0B&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;MERN+%2B+FastAPI+Specialist;AI+Applications+%26+Agents;Freelancer+%7C+Open-Source+Enthusiast" alt="Typing SVG" />
+  </a>
+</p>
+
+<h3 align="center">💻 Building Modern Web Apps | Exploring AI & Automation</h3>
 
 ---
 
 ### 🚀 About Me
-- 🌐 I build **scalable full-stack web apps** using **MERN** & **FastAPI**
-- 🤖 Passionate about **AI Applications & Agents** (Semantic Search, LLM Integrations, Automation)
-- 🛠️ Experienced with **Microservices, REST APIs, and Dockerized Applications**
-- 📚 Always learning and exploring new technologies
-- 📫 Reach me at: **your.email@example.com**
+- 🌐 Building **scalable full-stack apps** with **MERN & FastAPI**
+- 🤖 Exploring **AI Applications & Agents** (Semantic Search, LLM Integrations, Automation)
+- 🛠️ Hands-on with **Microservices, Docker, and REST APIs**
+- 🎯 Focused on clean code, modern design, and impactful projects
+- 🌱 Currently enhancing skills in **Generative AI** & **AI Agents**
 
 ---
 
@@ -27,47 +34,55 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django" />
   <br/>
   <!-- Database & Tools -->
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql,redis,docker,git,linux" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql,redis,docker,git,linux,vscode" />
 </p>
 
 ---
 
 ### 🌟 Featured Projects  
 
-🔹 [**Netflix Clone**](https://github.com/yourusername/netflix-clone) – MERN + JWT + Stripe + Modern UI  
-🔹 [**Remote Job Search App**](https://github.com/yourusername/job-search-app) – Next.js + Zustand + Remotive API  
-🔹 [**Travel Guide App**](https://github.com/yourusername/travel-guide) – REST APIs + Map Integration  
-🔹 [**Movie Explorer**](https://github.com/yourusername/movie-explorer) – Next.js + Zustand + TMDb API  
-🔹 [**AI News Search API**](https://github.com/yourusername/ai-news-api) – Next.js API Routes + pgvector + LLM Semantic Search  
+#### 🎬 Netflix Clone  
+> MERN + JWT Auth + Stripe + Responsive UI  
+[🔗 View Project](https://github.com/yourusername/netflix-clone)
 
-👉 Check more on my [Portfolio Website](https://yourportfolio.com)  
+#### 💼 Remote Job Search App  
+> Next.js + Zustand + Remotive API + Advanced Filtering  
+[🔗 View Project](https://github.com/yourusername/job-search-app)
+
+#### 🌍 Travel Guide App  
+> REST APIs + Map Integration + Country & City Info  
+[🔗 View Project](https://github.com/yourusername/travel-guide)
+
+#### 🎥 Movie Explorer  
+> Next.js + Zustand + TMDb API + Watchlist Feature  
+[🔗 View Project](https://github.com/yourusername/movie-explorer)
+
+#### 📰 AI News Search API  
+> Next.js API Routes + pgvector + LLM Semantic Search  
+[🔗 View Project](https://github.com/yourusername/ai-news-api)
 
 ---
 
-### 📊 GitHub Stats  
+### 🌐 Connect With Me  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical" alt="stats" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical" alt="streak" height="160"/>
-</p>
-
----
-
-### 🤝 Let’s Connect  
-
-<p align="center">
-  <a href="https://linkedin.com/in/yourusername" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+  <a href="https://zeeshan-portfolio-hazel.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/zeeshan-anwar-b68844295/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:your.email@example.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://yourportfolio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-%23FF7139.svg?&style=for-the-badge&logo=firefox&logoColor=white" height="40"/>
+  <a href="https://www.credly.com/users/zeeshan-anwar.af7e7562" target="_blank">
+    <img src="https://img.shields.io/badge/Credly-FF6F00?style=for-the-badge&logo=credly&logoColor=white" />
   </a>
 </p>
 
 ---
 
-⭐️ *“Code. Build. Innovate. Repeat.”*  
+### ✨ Quote I Live By  
+> “Code. Build. Innovate. Repeat.”  
 
+---
