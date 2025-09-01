@@ -69,7 +69,7 @@
   <a href="https://zeeshan-portfolio-hazel.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-FFB000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/zeeshan-anwar-b68844295/" target="_blank">
+  <a href="https://www.linkedin.com/in/zeeshan-anwar-73a8a828a/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:your.email@example.com" target="_blank">
